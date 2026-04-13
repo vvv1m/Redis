@@ -1,0 +1,32 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "RedisIdWorker",
+            "request": "launch",
+            "mainClass": "com.vvv1m.utils.RedisIdWorker",
+            "projectName": "redis-project"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-RedisProjectApplication<redis-project>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.vvv1m.RedisProjectApplication",
+            "projectName": "redis-project",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-RedisProjectApplication<redis-project>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.vvv1m.RedisProjectApplication",
+            "projectName": "redis-project",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env",
+            "vmArgs":"-Dserver.port=8082"
+        }
+    ]
+}
